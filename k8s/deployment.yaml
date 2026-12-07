@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: taskflow
-          image: ghcr.io/masud427/taskflow-api:ddef08f3813110bb5c84baef1e5955ac7a0bc1f7
+          image: ghcr.io/masud427/taskflow-api:898d0ce995303040f90d1d68882f1a880cc1afe6
           imagePullPolicy: Always
           ports:
             - containerPort: 5000
